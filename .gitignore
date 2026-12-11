@@ -1,0 +1,8 @@
+# dgxd-b0d1a3
+target/
+*.class
+.bundle/
+tmp/
+*.gem
+.DS_Store
+# mmzh-da7a
